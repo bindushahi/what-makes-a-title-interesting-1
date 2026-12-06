@@ -10,7 +10,7 @@ Dataset: https://huggingface.co/datasets/Bindu1111/what-makes-title-interesting-
 People decide whether to click based on a title. This project collected 638 titles, had six annotators rate interest on a 1-6 Likert scale, and ran a class Kaggle competition (MAE metric). The deployed system uses the MPNet-MLP approach from Ian Slackta's run2 (full-30 MAE 0.547, 2nd of 46).
 
 ## Usage
-Live app: [URL]
+Live app: https://dibyadg-title-interest-app.hf.space
 
 Run locally:
 pip install -r requirements.txt
