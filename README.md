@@ -2,7 +2,7 @@
 
 Predicts how interesting a content title is (1-6) for YouTube, Reddit, article, and podcast titles.
 
-Live app: [add URL after deploy]
+Live app: https://dibyadg-title-interest-app.hf.space
 Model: https://huggingface.co/dibyadg/title-interest-mpnet-mlp
 Dataset: https://huggingface.co/datasets/Bindu1111/what-makes-title-interesting-dataset
 
