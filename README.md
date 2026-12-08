@@ -68,6 +68,6 @@ The app validates input: an empty title returns "Please enter a title," a title 
 
 - Low agreement (Krippendorff's alpha = 0.150, exact agreement 22.9%): "interesting" is subjective; MAE about 0.55 is near the ceiling.
 - Hardest titles (DRISHYAM trailer, Portugal vs Norway spam) are not the high-disagreement ones; models fail on genuinely hard titles.
-- Trained on single-rater labels; test labels are 6-rater means.
-- Domain-level cues only; no persona/platform-specific modeling.
+- Trained on single-rater labels test labels are 6-rater means.
+- Domain-level cues only no persona/platform-specific modeling.
 
